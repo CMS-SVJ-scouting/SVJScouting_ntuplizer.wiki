@@ -1,5 +1,9 @@
-This page is (hopefully) updated with available scouting signal samples. Please use `xrootd`-compliant paths
+This page is (hopefully) updated with available scouting samples. Please use `xrootd`-compliant paths
 
-| Mediator masses | $r_inv$ | Path |
-| --------------- | ------- | ---- |
-| [700, 800, 900, 1000, 1500, 3000] | [0.3, 0.5, 0.7] | `/pnfs/psi.ch/cms/trivcat/store/t3groups/ethz-susy/darkshowers/samples/signal_scouting/PFNano/for_trigger_study/SVJ_std_UL2018_scouting_test_large` |
+|Sample name |type| Small description | Path |
+| --------------- |-----|--------------- | | --------------- |
+|SVJ hadronic | MiniAOD | 2018 scouting setup | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/cms_scouting/mini_aod/samples_scouting/` |
+|SVJ hadronic | MiniAOD | 2018 scouting setup | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/cms_scouting/mini_aod/SVJ_hadronic_std/` |
+|SVJ hadronic | MiniAOD | 2018 scouting setup | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/cms_scouting/mini_aod/SVJ_hadronic_std2/` |
+|SVJ leptons (fv democratic) | MiniAOD | 2018 scouting setup | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/cms_scouting/mini_aod/SVJ_leptons/` |
+|SVJTau (3rd gen fv enhanced) | MiniAOD | 2018 scouting setup | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/cms_scouting/mini_aod/SVJtaus/` |
