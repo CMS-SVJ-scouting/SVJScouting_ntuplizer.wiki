@@ -21,15 +21,15 @@ This page is (hopefully) updated with available scouting samples. Please use `xr
 |Sample name |type| Small description | Path |
 | --------------- |-----|---------------| --------------- |
 |QCD 2018 (v0) | PFNanoScout - TBT | HT binned, no JME corrections, no truth, no zero bias | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/QCD_HT_binned_2018_v0/` |
-|QCD (v1) | PFNanoScout - TBT | HT binned, no JME corrections, no truth, WITH zero bias | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/QCD_HT_binned_2018_v1/` |
+|QCD 2018 (v1) | PFNanoScout - TBT | HT binned, no JME corrections, no truth, WITH zero bias | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/QCD_HT_binned_2018_v1/` |
 |TTJets 2018 (v0) | PFNanoScout - TBT | Inclusive, no JME corrections, no truth, no zero bias | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/TTJets_inclusive_2018_v0/` |
 |TTJets 2018 (v1) | PFNanoScout - TBT | Inclusive, no JME corrections, no truth, WITH zero bias | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/TTJets_inclusive_2018_v1/` |
 |ZJets 2018 (v0) | PFNanoScout - TBT | HT binned, no JME corrections, no truth, no zero bias | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/ZJets_HT_binned_2018_v0/` |
 |WJets 2018 (v0) | PFNanoScout - TBT | Inclusive, no JME corrections, no truth, no zero bias | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/WJets_inclusive_2018_v0/` |
 |WJets 2018 (v1) | PFNanoScout - TBT | Inclusive, MET corrections, no truth, no zero bias | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/WJets_inclusive_2018_v1/` |
-|DY_inclusive 2018 (v0) | PFNanoScout - TBT | Inclusive, no JME corrections, no truth, no zero bias | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/DY_inclusive_binned_2018_v0/` |
-|DY_inclusive 2018 (v1) | PFNanoScout - TBT | Inclusive, no JME corrections, no truth, no zero bias, CHS Offline Jets | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/DY_inclusive_binned_2018_v1/` |
-|DY_inclusive 2018 (v2) | PFNanoScout - TBT | Inclusive, no JME corrections, no truth, no zero bias, Puppi Offline Jets | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/DY_inclusive_binned_2018_v2/` |
+|DY  2018 (v0) | PFNanoScout - TBT | Inclusive, no JME corrections, no truth, no zero bias | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/DY_inclusive_binned_2018_v0/` |
+|DY 2018 (v1) | PFNanoScout - TBT | Inclusive, HLT JECs & CHS Offline Jets , no truth, no zero bias | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/DY_inclusive_binned_2018_v1/` |
+|DY  2018 (v2) | PFNanoScout - TBT | Inclusive, HLT JECs & Puppi Offline Jets, no truth, no zero bias | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/DY_inclusive_binned_2018_v2/` |
 
 
 |Sample name |type| Small description | Path |
