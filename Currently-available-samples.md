@@ -1,4 +1,5 @@
 This page is (hopefully) updated with available scouting samples. Please use `xrootd`-compliant paths
+Here: TBT (= to be transferred), TBR (to be renamed), TBM (to be moved)
 
 |Sample name |type| Small description | Path |
 | --------------- |-----|---------------| --------------- |
