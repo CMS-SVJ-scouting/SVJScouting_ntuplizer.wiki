@@ -21,7 +21,7 @@ Here: TBT (= to be transferred), TBR (to be renamed), TBM (to be moved)
 
 |Sample name |type| Small description | Path |
 | --------------- |-----|---------------| --------------- |
-|QCD 2018 (v0) | PFNanoScout - TBT | HT binned, no JME corrections, no truth, no zero bias | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/QCD_HT_binned_2018_v0/` |
+|QCD 2018 (v0) | PFNanoScout | HT binned, no JME corrections, no truth, no zero bias | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/QCD_HT_binned_2018_v0/` |
 |QCD 2018 (v1) | PFNanoScout - TBT | HT binned, no JME corrections, no truth, WITH zero bias | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/QCD_HT_binned_2018_v1/` |
 |TTJets 2018 (v0) | PFNanoScout | Inclusive, no JME corrections, no truth, no zero bias | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/TTJets_inclusive_2018_v0/` |
 |TTJets 2018 (v1) | PFNanoScout - TBT | Inclusive, no JME corrections, no truth, WITH zero bias | `root://storage01.lcg.cscs.ch:1096//pnfs/lcg.cscs.ch/cms/trivcat/store/user/cazzanig/darkshowers/samples/scouting/PFNano/TTJets_inclusive_2018_v1/` |
