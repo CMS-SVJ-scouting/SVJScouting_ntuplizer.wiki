@@ -13,7 +13,7 @@ This page summarise the expected cross-sections for signal and backgrounds to be
 |SVJh             |   1500      |     1.822            | 
 
 
-|Background       |  Bin             | Nominal x-section (pb) |
+|Background       |  Bin             | Nominal x-section (pb) [XSDB] |
 | --------------- | -----------------| ----------------------|
 |QCD             |   HT-300To500    |     323400           |                 
 |QCD             |   HT-500To700    |     30140            | 
@@ -24,16 +24,16 @@ This page summarise the expected cross-sections for signal and backgrounds to be
 
 
 
-|Background       |  Bin             | Nominal x-section (pb) |
+|Background       |  Bin             | Nominal x-section (pb) [XSDB] |
 | --------------- | -----------------| ----------------------|
 |TTJets           |   Inclusive    |     471.7           |      
 
 
-|Background       |  Bin             | Nominal x-section (pb) |
+|Background       |  Bin             | Nominal x-section (pb) [XSDB] |
 | --------------- | -----------------| ----------------------|
 |WJets            |   Inclusive      |     52940           |     
 
-|Background       |  Bin             | Nominal x-section (pb) |
+|Background       |  Bin             | Nominal x-section (pb) [XSDB] |
 | --------------- | -----------------| ----------------------|
 |ZJets             |   HT-100To200    |     267           |                 
 |ZJets             |   HT-200To400    |     73.08            | 
