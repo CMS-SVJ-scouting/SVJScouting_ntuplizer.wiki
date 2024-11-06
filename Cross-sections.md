@@ -11,6 +11,7 @@ This page summarise the expected cross-sections for signal and backgrounds to be
 |SVJh             |   1300      |     3.476             | 
 |SVJh             |   1400      |     2.498            | 
 |SVJh             |   1500      |     1.822            | 
+|SVJh             |   3000      |     0.0412           | 
 
 
 |Background       |  Bin             | Nominal x-section (pb) [XSDB] |
